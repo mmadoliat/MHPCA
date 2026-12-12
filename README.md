@@ -192,9 +192,8 @@ reference will be added here once the paper is available.
 ## Authors
 
 - Mehdi Maadooliat ([ORCID](https://orcid.org/0000-0002-5408-2676))
-- Hossein Haghbin, maintainer ([ORCID](https://orcid.org/0000-0001-8416-2354))
 - Yue Zhao ([ORCID](https://orcid.org/0009-0000-4561-9163))
-- Soroush Mahmoudiandehkordi
+- Soroush Mahmoudiandehkordi, maintainer
 
 ## License
 

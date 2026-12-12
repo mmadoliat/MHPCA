@@ -17,13 +17,12 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Hossein Haghbin \email{haghbin@pgu.ac.ir} (\href{https://orcid.org/0000-0001-8416-2354}{ORCID})
+\strong{Maintainer}: Soroush Mahmoudiandehkordi \email{soroush.mahmoudiandehkordi@mu.edu}
 
 Authors:
 \itemize{
   \item Mehdi Maadooliat \email{mehdi.maadooliat@mu.edu} (\href{https://orcid.org/0000-0002-5408-2676}{ORCID})
   \item Yue Zhao \email{yue.zhao@mu.edu} (\href{https://orcid.org/0009-0000-4561-9163}{ORCID})
-  \item Soroush Mahmoudiandehkordi \email{soroush.mahmoudiandehkordi@mu.edu}
 }
 
 }
