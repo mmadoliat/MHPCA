@@ -4,12 +4,22 @@
 \alias{nfd}
 \title{Define a Set of Multidimensional Non Functional Data Objects}
 \usage{
-nfd(data)
+nfd(data, spars_par = NULL)
 }
 \arguments{
 \item{data}{A numeric matrix of data points.}
+
+\item{spars_par}{Optional integer vector of sparsity parameters to store
+with the object.}
+}
+\value{
+`nfd` object
 }
 \description{
 The `nfd` class represents a set of multidimensional vector data.
 Vector data objects are constructed by specifying a matrix of data points.
+}
+\examples{
+x <- matrix(rnorm(100),ncol = 10)
+nfd_obj <- nfd(x)
 }

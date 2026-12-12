@@ -2,15 +2,23 @@
 % Please edit documentation in R/imgMethods.R
 \name{print.img}
 \alias{print.img}
-\title{Title}
+\title{Print Method for `img` Objects}
 \usage{
 \method{print}{img}(x, ...)
 }
 \arguments{
-\item{x}{}
+\item{x}{a matrix}
 
-\item{...}{}
+\item{...}{other args}
+}
+\value{
+Invisibly returns `x`.
 }
 \description{
-Title
+Print Method for `img` Objects
+}
+\examples{
+ x <- matrix(rnorm(100),ncol = 10)
+img_obj <- img(x)
+print(img_obj)
 }

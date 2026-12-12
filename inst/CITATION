@@ -1,0 +1,18 @@
+citHeader("To cite MHPCA in publications, please use:")
+
+bibentry(
+  bibtype       = "Misc",
+  key           = "mahmoudiandehkordi2026smooth",
+  title         = "Smooth and Sparse Principal Components for Hybrid Functional and Vector Data",
+  author        = c(person("Soroush", "Mahmoudiandehkordi"),
+                    person("Yue", "Zhao"),
+                    person("Mehdi", "Maadooliat")),
+  year          = "2026",
+  eprint        = "xxxx.yyyyy",
+  archivePrefix = "arXiv",
+  doi           = "10.48550/arXiv.xxxx.yyyyy",
+  note          = "arXiv preprint"
+)
+
+citFooter("The code for the simulation study and the data analyses of this paper is in",
+          "system.file(\"paper\", package = \"MHPCA\").")

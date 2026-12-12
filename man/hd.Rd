@@ -5,10 +5,12 @@
 \alias{Hd}
 \title{Define a Set of Hybrid Data objects}
 \usage{
-Hd(...)
+Hd(..., spars_par = NULL)
 }
 \arguments{
 \item{...}{A `mfd` objects which have separated by comma}
+
+\item{spars_par}{assign sparsity parameters of observations to hd object}
 }
 \description{
 The `hd` class represents functional data ...
@@ -32,7 +34,7 @@ mfd2 <- Mfd(argval2, X2, mdbs1)
 hd1 <- Hd(mfd1, mfd2)
 hd1[1]
 hd1[1, 1]
-hd1[1:5, 2]
+hd1[1:5, 1]
 hd1[, 1]
 hd1[1:5, ]
 evalarg <- list(argval1, argval2)
@@ -54,6 +56,8 @@ bimfdplot(hd1)
 \item{\code{mf}}{a `mvmfd` object}
 
 \item{\code{nf}}{a `mvnfd` object}
+
+\item{\code{spars_par}}{assign sparsity parameters of observations to hd object}
 }
 \if{html}{\out{</div>}}
 }
@@ -72,13 +76,15 @@ bimfdplot(hd1)
 \subsection{Method \code{new()}}{
 Constructor for `hd` objects (same as 'Hd')
 \subsection{Usage}{
-\if{html}{\out{<div class="r">}}\preformatted{hd$new(...)}\if{html}{\out{</div>}}
+\if{html}{\out{<div class="r">}}\preformatted{hd$new(..., spars_par = NULL)}\if{html}{\out{</div>}}
 }
 
 \subsection{Arguments}{
 \if{html}{\out{<div class="arguments">}}
 \describe{
 \item{\code{...}}{A `mfd` or `nfd` objects which have separated by comma}
+
+\item{\code{spars_par}}{assign sparsity parameters of observations to hd object}
 }
 \if{html}{\out{</div>}}
 }

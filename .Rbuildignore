@@ -2,6 +2,8 @@
 ^\.Rproj\.user$
 ^cran-comments\.md$
 ^CRAN-SUBMISSION$
+^dev$
+^CLAUDE\.md$
 ^LICENSE\.md$
 ^_pkgdown\.yml$
 ^docs$
