@@ -25,8 +25,8 @@ Useful links:
 
 ## Author
 
-**Maintainer**: Hossein Haghbin <haghbin@pgu.ac.ir>
-([ORCID](https://orcid.org/0000-0001-8416-2354))
+**Maintainer**: Soroush Mahmoudiandehkordi
+<soroush.mahmoudiandehkordi@mu.edu>
 
 Authors:
 
@@ -35,5 +35,3 @@ Authors:
 
 - Yue Zhao <yue.zhao@mu.edu>
   ([ORCID](https://orcid.org/0009-0000-4561-9163))
-
-- Soroush Mahmoudiandehkordi <soroush.mahmoudiandehkordi@mu.edu>

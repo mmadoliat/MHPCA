@@ -5,12 +5,9 @@
 - **Mehdi Maadooliat**. Author.
   [](https://orcid.org/0000-0002-5408-2676)
 
-- **Hossein Haghbin**. Author, maintainer.
-  [](https://orcid.org/0000-0001-8416-2354)
-
 - **Yue Zhao**. Author. [](https://orcid.org/0009-0000-4561-9163)
 
-- **Soroush Mahmoudiandehkordi**. Author.
+- **Soroush Mahmoudiandehkordi**. Author, maintainer.
 
 ## Citation
 
