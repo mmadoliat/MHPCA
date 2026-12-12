@@ -1,17 +1,24 @@
 <urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
 <url><loc>https://mmadoliat.github.io/MHPCA/404.html</loc></url>
+<url><loc>https://mmadoliat.github.io/MHPCA/CLAUDE.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/LICENSE-text.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/LICENSE.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/authors.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/index.html</loc></url>
-<url><loc>https://mmadoliat.github.io/MHPCA/reference/MotionSenseDataset.html</loc></url>
+<url><loc>https://mmadoliat.github.io/MHPCA/reference/MHPCA-package.html</loc></url>
+<url><loc>https://mmadoliat.github.io/MHPCA/reference/Ops.basismfd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/basismfd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/bimfdplot.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/cash-.nfd.html</loc></url>
+<url><loc>https://mmadoliat.github.io/MHPCA/reference/cash-set-.nfd.html</loc></url>
+<url><loc>https://mmadoliat.github.io/MHPCA/reference/compute_eBIC_hybrid.html</loc></url>
+<url><loc>https://mmadoliat.github.io/MHPCA/reference/dim_original.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/dot-hd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/dot-mfd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/dot-mvmfd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/dot-mvnfd.html</loc></url>
+<url><loc>https://mmadoliat.github.io/MHPCA/reference/eBIC_sequential_hybrid.html</loc></url>
+<url><loc>https://mmadoliat.github.io/MHPCA/reference/electrical_power_data.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/hd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/img.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/index.html</loc></url>
@@ -22,6 +29,7 @@
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/inprod_nfd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/is.basismfd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/is.hd.html</loc></url>
+<url><loc>https://mmadoliat.github.io/MHPCA/reference/is.img.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/is.mfd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/is.mvbasismfd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/is.mvmfd.html</loc></url>
@@ -31,6 +39,7 @@
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/mean.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/mfd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/mhpca.html</loc></url>
+<url><loc>https://mmadoliat.github.io/MHPCA/reference/motion_sense_data.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/mvbasismfd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/mvmfd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/mvnfd.html</loc></url>
@@ -42,6 +51,7 @@
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/norm_nfd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/pen_fun.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/plot.html</loc></url>
+<url><loc>https://mmadoliat.github.io/MHPCA/reference/plot_cv.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/plus-.hd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/plus-.mfd.html</loc></url>
 <url><loc>https://mmadoliat.github.io/MHPCA/reference/plus-.mvmfd.html</loc></url>
