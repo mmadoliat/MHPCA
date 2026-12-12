@@ -1,6 +1,6 @@
-# Code for the paper
+# Code and Supplementary Material for the paper
 
-R code (and three Python scripts for the TCGA data) behind the simulation study and the data analyses of
+The Supplementary Material (PDF), and the R code (and three Python scripts for the TCGA data) behind the simulation study and the data analyses of
 
 > Mahmoudiandehkordi, S., Zhao, Y. and Maadooliat, M.
 > *Smooth and Sparse Principal Components for Hybrid Functional and Vector Data.*
@@ -13,6 +13,12 @@ Run `citation("MHPCA")` for the reference. After installing MHPCA, this folder i
 | `01_simulation/` | Section 6 | S1 Additional simulation results |
 | `02_yeast/` | Section 2 (Figure 2.1), Section 7 | S2 Additional results for the yeast data |
 | `03_tcga_brca/` | -- | S3 TCGA breast cancer analysis, S4 Additional results for the TCGA data |
+
+The Supplementary Material itself (S1-S4, 33 pages) is in `supplementary_material.pdf` in this folder:
+
+```r
+browseURL(system.file("paper", "supplementary_material.pdf", package = "MHPCA"))
+```
 
 Comments inside the scripts use the numbering of an earlier draft: Appendix C = S1, Appendix D = S2,
 Section 8 = S3, Appendix E = S4.
