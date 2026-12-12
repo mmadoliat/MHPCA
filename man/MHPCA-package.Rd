@@ -12,6 +12,7 @@ Methods and tools for implementing multivariate hybrid principal component analy
 Useful links:
 \itemize{
   \item \url{https://github.com/mmadoliat/MHPCA}
+  \item \url{https://mmadoliat.github.io/MHPCA/}
 }
 
 }
